@@ -30,7 +30,7 @@ export default function Resume() {
           <address>
             <span>Based in Saudi Arabia</span>
             <span>Available immediately · Open to relocating to Riyadh</span>
-            <span>+20 150 715 1549</span>
+            <span>+966 57 064 1443</span>
             <a href="mailto:yasir.petro.analytics@outlook.com">yasir.petro.analytics@outlook.com</a>
             <a href="https://www.linkedin.com/in/yasirawad">linkedin.com/in/yasirawad</a>
             <a href="https://github.com/Yasir101-hi">github.com/Yasir101-hi</a>
