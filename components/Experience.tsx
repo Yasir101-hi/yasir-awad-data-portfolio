@@ -5,7 +5,7 @@ const experiences = [
     title: "Freelance Data Analyst",
     company: "Self-Employed",
     location: "Remote",
-    period: "Apr 2025 – Present",
+    period: "Jul 2025 – Present",
     points: [
       "Delivered Power BI dashboards and data analysis solutions for retail and business clients across Saudi Arabia and Egypt.",
       "Built KPI dashboards to track sales performance, operational performance, and business trends.",

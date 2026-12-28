@@ -39,7 +39,7 @@ export default function Resume() {
 
         <section className="resume-section resume-summary">
           <h2>Professional Summary</h2>
-          <p className="text-justify">Data Analyst with hands-on experience using Power BI, SQL, Python, and Excel to build dashboards, automate reporting, and turn complex datasets into actionable business insights. Delivered 6 Power BI reports for clients in Egypt and Saudi Arabia and completed 25+ analytics projects across business, operational, and energy use cases.</p>
+          <p className="text-justify">Data Analyst with hands-on experience using Power BI, SQL, Python, and Excel to build dashboards, automate reporting, and turn complex datasets into actionable business insights. Delivered Power BI dashboards and KPI reports for freelance client projects, including a small retail business in Saudi Arabia, and completed 25+ analytics projects across business, operational, and energy use cases.</p>
         </section>
 
         <section className="resume-section">
@@ -58,12 +58,13 @@ export default function Resume() {
           <article className="resume-role">
             <div className="resume-role-heading">
               <div><h4>Freelance Data Analyst</h4><p>Self-Employed · Remote</p></div>
-              <time>Apr 2025 – Present</time>
+              <time>Jul 2025 – Present</time>
             </div>
             <ul>
-              <li>Delivered 6 Power BI reports for clients in Saudi Arabia and Egypt, translating stakeholder requirements into KPI tracking and management reporting solutions.</li>
-              <li>Reduced recurring reporting effort by approximately 4 hours per week through Power Query ETL workflows and structured dashboard refresh processes.</li>
-              <li>Built data models, DAX measures, and 3 executive dashboards, producing 12 insight-driven outputs and recommendations for decision-makers.</li>
+              <li>Delivered Power BI dashboards and KPI reports for freelance client projects, including a small retail business in Saudi Arabia.</li>
+              <li>Built a four-page dashboard for the retail client covering sales, customers, and inventory across four branches.</li>
+              <li>Developed data models and DAX measures for revenue, margin, growth, and reorder risk.</li>
+              <li>Set up refreshable reports in Power Query to reduce manual reporting work.</li>
             </ul>
           </article>
 

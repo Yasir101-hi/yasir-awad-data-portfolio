@@ -8,7 +8,7 @@ const experienceGroups = [
     title: "Data & Analytics Experience",
     items: [
       {
-        date: "April 2025 — Present",
+        date: "July 2025 — Present",
         role: "Freelance Data Analyst",
         company: "Self-employed · Remote",
         copy: "Developing Power BI dashboards, KPI reports, and analytical solutions for business and operational use cases.",
