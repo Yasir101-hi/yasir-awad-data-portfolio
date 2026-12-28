@@ -28,8 +28,8 @@ export default function Resume() {
             <h2>Data Analyst | Power BI | SQL | Python | Business Intelligence</h2>
           </div>
           <address>
-            <span>6th of October City, Giza, Egypt</span>
-            <span>Open to international relocation and visa-sponsored opportunities</span>
+            <span>Based in Saudi Arabia</span>
+            <span>Available immediately · Open to relocating to Riyadh</span>
             <span>+20 150 715 1549</span>
             <a href="mailto:yasir.petro.analytics@outlook.com">yasir.petro.analytics@outlook.com</a>
             <a href="https://www.linkedin.com/in/yasirawad">linkedin.com/in/yasirawad</a>

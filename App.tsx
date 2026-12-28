@@ -476,9 +476,9 @@ const contactLinks = [
     )
   },
   {
-    name: "Cairo, Egypt",
-    href: "https://www.google.com/maps/search/?api=1&query=Cairo%2C%20Egypt",
-    external: true,
+    name: "Available for Work",
+    href: "#contact",
+    external: false,
     icon: (
       <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#159b74" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" />
@@ -542,7 +542,7 @@ function ResumePage() {
             <h2>Data Analyst &amp; Business Intelligence</h2>
           </div>
           <address>
-            <span>Cairo, Egypt</span>
+            <span>Saudi Arabia</span>
             <a href="mailto:yasir.petro.analytics@outlook.com">yasir.petro.analytics@outlook.com</a>
             <a href="https://www.linkedin.com/in/yasirawad">linkedin.com/in/yasirawad</a>
             <a href="https://github.com/Yasir101-hi">github.com/Yasir101-hi</a>
@@ -679,7 +679,7 @@ export default function App() {
             <a className="button primary" href="#projects">Explore Projects <Arrow /></a>
             <a className="button secondary" href="/resume" aria-label="View Yasir Awad’s online resume">View Resume <Arrow /></a>
           </div>
-          <p className="hero-availability">Based in Cairo · Open to remote, relocation, and visa-sponsored opportunities</p>
+          <p className="hero-availability">Based in Saudi Arabia · Available immediately · Open to relocating to Riyadh</p>
           <div className="tool-strip" aria-label="Contact links">
             {contactLinks.map((link) => (
               <a
@@ -721,7 +721,7 @@ export default function App() {
             <div><dt>Focus</dt><dd>Power BI dashboards, KPI reporting, and operational analytics</dd></div>
             <div><dt>Domains</dt><dd>Retail, operations, education, and energy</dd></div>
             <div><dt>Background</dt><dd>Petroleum Engineering</dd></div>
-            <div><dt>Availability</dt><dd>Open to remote, relocation, and visa sponsorship opportunities</dd></div>
+            <div><dt>Availability</dt><dd>Based in Saudi Arabia, available immediately, open to relocating to Riyadh</dd></div>
           </dl>
         </aside>
       </section>
@@ -958,7 +958,7 @@ export default function App() {
       <section className="contact" id="contact">
         <p className="section-label light">07 · Contact</p>
         <h2>Let&apos;s turn data into clear decisions.</h2>
-        <p className="text-justify">I am open to Data Analyst, BI Analyst, Reporting Analyst, and Operations Analyst opportunities with remote, relocation, or visa-sponsorship options.</p>
+        <p className="text-justify">I am based in Saudi Arabia, available immediately, and open to relocating to Riyadh for Data Analyst, BI Analyst, Reporting Analyst, and Operations Analyst roles. I am also open to remote work.</p>
         <a href="mailto:yasir.petro.analytics@outlook.com?subject=Portfolio%20Inquiry%20%E2%80%94%20Yasir%20Awad&body=Hello%20Yasir%2C%0A%0AI%20viewed%20your%20data%20analytics%20portfolio%20and%20would%20like%20to%20discuss%20an%20opportunity%20with%20you.%0A%0ABest%20regards%2C" className="button primary contact-button">Email Me <Arrow /></a>
         <div className="contact-links">
           <a href="mailto:yasir.petro.analytics@outlook.com" aria-label="Email">
@@ -975,7 +975,7 @@ export default function App() {
           </a>
           <span aria-label="Location">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-            Cairo, Egypt
+            Saudi Arabia
           </span>
         </div>
       </section>
